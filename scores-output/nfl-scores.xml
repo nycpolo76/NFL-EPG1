@@ -4,23 +4,7 @@
     <display-name>Kansas City Chiefs @ Los Angeles Rams</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261203090018 +0000" stop="20261203110000 +0000" channel="teamarr-event-401873096">
-    <title lang="en">Today @ 8:15 PM EST: Chiefs @ Rams</title>
-    <desc lang="en">Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261203110000 +0000" stop="20261203170000 +0000" channel="teamarr-event-401873096">
-    <title lang="en">Today @ 8:15 PM EST: Chiefs @ Rams</title>
-    <desc lang="en">Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203230000 +0000" channel="teamarr-event-401873096">
+  <programme start="20261203170021 +0000" stop="20261203230000 +0000" channel="teamarr-event-401873096">
     <title lang="en">Today @ 8:15 PM EST: Chiefs @ Rams</title>
     <desc lang="en">Rams host Chiefs on Thursday night for the first time since their epic 54-51 showdown in 2018</desc>
     <category lang="en">Sports</category>
@@ -47,24 +31,32 @@
     <live />
   </programme>
   <programme start="20261204044500 +0000" stop="20261204060000 +0000" channel="teamarr-event-401873096">
-    <title lang="en">Final score pending</title>
-    <desc lang="en">🏈 Kansas City Chiefs @ Los Angeles Rams | ⏳ Awaiting the official final result | 🏟️ SoFi Stadium</desc>
+    <title lang="en">FINAL: Chiefs 17 – Rams 10</title>
+    <desc lang="en">Kansas City Chiefs 17, Los Angeles Rams 10. Final. Score checked 2026-12-04 09:40 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261204060000 +0000" stop="20261204120000 +0000" channel="teamarr-event-401873096">
-    <title lang="en">Final score pending</title>
-    <desc lang="en">🏈 Kansas City Chiefs @ Los Angeles Rams | ⏳ Awaiting the official final result | 🏟️ SoFi Stadium</desc>
+    <title lang="en">FINAL: Chiefs 17 – Rams 10</title>
+    <desc lang="en">Kansas City Chiefs 17, Los Angeles Rams 10. Final. Score checked 2026-12-04 09:40 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204150018 +0000" channel="teamarr-event-401873096">
-    <title lang="en">Final score pending</title>
-    <desc lang="en">🏈 Kansas City Chiefs @ Los Angeles Rams | ⏳ Awaiting the official final result | 🏟️ SoFi Stadium</desc>
+  <programme start="20261204120000 +0000" stop="20261204180000 +0000" channel="teamarr-event-401873096">
+    <title lang="en">FINAL: Chiefs 17 – Rams 10</title>
+    <desc lang="en">Kansas City Chiefs 17, Los Angeles Rams 10. Final. Score checked 2026-12-04 09:40 UTC.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261204230021 +0000" channel="teamarr-event-401873096">
+    <title lang="en">FINAL: Chiefs 17 – Rams 10</title>
+    <desc lang="en">Kansas City Chiefs 17, Los Angeles Rams 10. Final. Score checked 2026-12-04 09:40 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
