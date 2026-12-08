@@ -1,73 +1,73 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873107">
-    <display-name>Houston Texans @ Pittsburgh Steelers</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873108">
+    <display-name>Dallas Cowboys @ Seattle Seahawks</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261206180014 +0000" stop="20261206230000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">Today @ 8:20 PM EST: Texans @ Steelers</title>
-    <desc lang="en">Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits</desc>
+  <programme start="20261207180017 +0000" stop="20261207230000 +0000" channel="teamarr-event-401873108">
+    <title lang="en">Today @ 8:15 PM EST: Cowboys @ Seahawks</title>
+    <desc lang="en">Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207012000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">Today @ 8:20 PM EST: Texans @ Steelers</title>
-    <desc lang="en">Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits</desc>
+  <programme start="20261207230000 +0000" stop="20261208011500 +0000" channel="teamarr-event-401873108">
+    <title lang="en">Today @ 8:15 PM EST: Cowboys @ Seahawks</title>
+    <desc lang="en">Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261207012000 +0000" stop="20261207045000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">Houston Texans @ Pittsburgh Steelers</title>
-    <sub-title lang="en">Sun 8:20 PM EST | NBC | Acrisure Stadium | 🎲 Betting: HOU -2.5 Odds via DraftKings</sub-title>
-    <desc lang="en">🏈 Steelers are still adjusting to a new normal after Aaron Rodgers' exit as surging Houston visits | 📊 Texans (5-6) @ Steelers (7-4) | 📺 NBC</desc>
+  <programme start="20261208011500 +0000" stop="20261208044500 +0000" channel="teamarr-event-401873108">
+    <title lang="en">Dallas Cowboys @ Seattle Seahawks</title>
+    <sub-title lang="en">Mon 8:15 PM EST | ESPN, ABC | Lumen Field | 🎲 Betting: SEA -6 Odds via DraftKings</sub-title>
+    <desc lang="en">🏈 Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night | 📊 Cowboys (5-7) @ Seahawks (6-5) | 📺 ESPN</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261207045000 +0000" stop="20261207060000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">FINAL: Texans 10 – Steelers 13</title>
-    <desc lang="en">Houston Texans 10, Pittsburgh Steelers 13. Final. Score checked 2026-12-07 08:03 UTC.</desc>
+  <programme start="20261208044500 +0000" stop="20261208060000 +0000" channel="teamarr-event-401873108">
+    <title lang="en">FINAL: Cowboys 10 – Seahawks 36</title>
+    <desc lang="en">Dallas Cowboys 10, Seattle Seahawks 36. Final. Score checked 2026-12-08 05:00 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">FINAL: Texans 10 – Steelers 13</title>
-    <desc lang="en">Houston Texans 10, Pittsburgh Steelers 13. Final. Score checked 2026-12-07 08:03 UTC.</desc>
+  <programme start="20261208060000 +0000" stop="20261208120000 +0000" channel="teamarr-event-401873108">
+    <title lang="en">FINAL: Cowboys 10 – Seahawks 36</title>
+    <desc lang="en">Dallas Cowboys 10, Seattle Seahawks 36. Final. Score checked 2026-12-08 05:00 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">FINAL: Texans 10 – Steelers 13</title>
-    <desc lang="en">Houston Texans 10, Pittsburgh Steelers 13. Final. Score checked 2026-12-07 08:03 UTC.</desc>
+  <programme start="20261208120000 +0000" stop="20261208180000 +0000" channel="teamarr-event-401873108">
+    <title lang="en">FINAL: Cowboys 10 – Seahawks 36</title>
+    <desc lang="en">Dallas Cowboys 10, Seattle Seahawks 36. Final. Score checked 2026-12-08 05:00 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261207180000 +0000" stop="20261208000000 +0000" channel="teamarr-event-401873107">
-    <title lang="en">FINAL: Texans 10 – Steelers 13</title>
-    <desc lang="en">Houston Texans 10, Pittsburgh Steelers 13. Final. Score checked 2026-12-07 08:03 UTC.</desc>
+  <programme start="20261208180000 +0000" stop="20261209000000 +0000" channel="teamarr-event-401873108">
+    <title lang="en">FINAL: Cowboys 10 – Seahawks 36</title>
+    <desc lang="en">Dallas Cowboys 10, Seattle Seahawks 36. Final. Score checked 2026-12-08 05:00 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261208000000 +0000" stop="20261208000014 +0000" channel="teamarr-event-401873107">
-    <title lang="en">FINAL: Texans 10 – Steelers 13</title>
-    <desc lang="en">Houston Texans 10, Pittsburgh Steelers 13. Final. Score checked 2026-12-07 08:03 UTC.</desc>
+  <programme start="20261209000000 +0000" stop="20261209000017 +0000" channel="teamarr-event-401873108">
+    <title lang="en">FINAL: Cowboys 10 – Seahawks 36</title>
+    <desc lang="en">Dallas Cowboys 10, Seattle Seahawks 36. Final. Score checked 2026-12-08 05:00 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
