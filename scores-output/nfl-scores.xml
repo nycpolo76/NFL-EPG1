@@ -1,73 +1,64 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873109">
-    <display-name>Minnesota Vikings @ New England Patriots</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873123">
+    <display-name>Pittsburgh Steelers @ Jacksonville Jaguars</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261210190015 +0000" stop="20261210230000 +0000" channel="teamarr-event-401873109">
-    <title lang="en">Today @ 8:15 PM EST: Vikings @ Patriots</title>
-    <desc lang="en">Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots</desc>
+  <programme start="20261213230016 +0000" stop="20261214050000 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Mon 14 Dec @ 8:15 PM EST: Steelers @ Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST | 🎲 JAX -6 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261210230000 +0000" stop="20261211011500 +0000" channel="teamarr-event-401873109">
-    <title lang="en">Today @ 8:15 PM EST: Vikings @ Patriots</title>
-    <desc lang="en">Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots</desc>
+  <programme start="20261214050000 +0000" stop="20261214110000 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Mon 14 Dec @ 8:15 PM EST: Steelers @ Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST | 🎲 JAX -6 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="teamarr-event-401873109">
-    <title lang="en">Minnesota Vikings @ New England Patriots</title>
-    <sub-title lang="en">Thu 8:15 PM EST | Prime Video | Gillette Stadium | 🎲 Betting: MIN -4.5 Odds via DraftKings</sub-title>
-    <desc lang="en">🏈 Back with Minnesota, Kirk Cousins hoping 2nd time is the charm as Vikings visit Patriots | 📊 Vikings (9-3) @ Patriots (7-5) | 📺 Prime Video</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Mon 14 Dec @ 8:15 PM EST: Steelers @ Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST | 🎲 JAX -6 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Mon 14 Dec @ 8:15 PM EST: Steelers @ Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST | 🎲 JAX -6 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261214230000 +0000" stop="20261215011500 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Mon 14 Dec @ 8:15 PM EST: Steelers @ Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST | 🎲 JAX -6 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261215011500 +0000" stop="20261215044500 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Pittsburgh Steelers @ Jacksonville Jaguars</title>
+    <desc lang="en">📰 Jaguars looking for another bounce-back game at home against the surging Steelers on Monday night | 🏈 NFL • Week 14 | PIT 8-4 • JAX 8-4 | 🏟️ EverBank Stadium | 📺 ESPN | 🕒 Mon 14 Dec 8:15 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261211044500 +0000" stop="20261211060000 +0000" channel="teamarr-event-401873109">
-    <title lang="en">FINAL: Vikings 10 – Patriots 9</title>
-    <desc lang="en">Minnesota Vikings 10, New England Patriots 9. Final. Score checked 2026-12-11 08:04 UTC.</desc>
+  <programme start="20261215044500 +0000" stop="20261215050016 +0000" channel="teamarr-event-401873123">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 14 | Steelers @ Jaguars | Scheduled for Mon 14 Dec 8:15 PM EST. | No confirmed result in this guide update.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="teamarr-event-401873109">
-    <title lang="en">FINAL: Vikings 10 – Patriots 9</title>
-    <desc lang="en">Minnesota Vikings 10, New England Patriots 9. Final. Score checked 2026-12-11 08:04 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="teamarr-event-401873109">
-    <title lang="en">FINAL: Vikings 10 – Patriots 9</title>
-    <desc lang="en">Minnesota Vikings 10, New England Patriots 9. Final. Score checked 2026-12-11 08:04 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="teamarr-event-401873109">
-    <title lang="en">FINAL: Vikings 10 – Patriots 9</title>
-    <desc lang="en">Minnesota Vikings 10, New England Patriots 9. Final. Score checked 2026-12-11 08:04 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261212000000 +0000" stop="20261212010015 +0000" channel="teamarr-event-401873109">
-    <title lang="en">FINAL: Vikings 10 – Patriots 9</title>
-    <desc lang="en">Minnesota Vikings 10, New England Patriots 9. Final. Score checked 2026-12-11 08:04 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MinnesotaVikings/NewEnglandPatriots/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
