@@ -1,64 +1,64 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873123">
-    <display-name>Pittsburgh Steelers @ Jacksonville Jaguars</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873124">
+    <display-name>San Francisco 49ers @ Los Angeles Chargers</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261215011500 +0000" stop="20261215044500 +0000" channel="teamarr-event-401873123">
-    <title lang="en">Pittsburgh Steelers @ Jacksonville Jaguars</title>
-    <desc lang="en">🏈 Between cranes, scaffolding and temporary lights positioned in a tarped-off upper deck, Jacksonville's stadium hardly looked ready for primetime. | 🏁 FINAL: PIT 9 - JAX 27</desc>
+  <programme start="20261217110017 +0000" stop="20261217170000 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Thu 17 Dec @ 8:15 PM EST: 49ers @ Chargers</title>
+    <desc lang="en">📰 49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler | 🏈 NFL • Week 15 | SF 12-1 • LAC 2-11 | 🏟️ SoFi Stadium | 📺 Prime Video | 🕒 Thu 17 Dec 8:15 PM EST | 🎲 SF -10 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217230000 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Thu 17 Dec @ 8:15 PM EST: 49ers @ Chargers</title>
+    <desc lang="en">📰 49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler | 🏈 NFL • Week 15 | SF 12-1 • LAC 2-11 | 🏟️ SoFi Stadium | 📺 Prime Video | 🕒 Thu 17 Dec 8:15 PM EST | 🎲 SF -10 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218011500 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Thu 17 Dec @ 8:15 PM EST: 49ers @ Chargers</title>
+    <desc lang="en">📰 49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler | 🏈 NFL • Week 15 | SF 12-1 • LAC 2-11 | 🏟️ SoFi Stadium | 📺 Prime Video | 🕒 Thu 17 Dec 8:15 PM EST | 🎲 SF -10 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="teamarr-event-401873124">
+    <title lang="en">San Francisco 49ers @ Los Angeles Chargers</title>
+    <desc lang="en">📰 49ers chase a first-round bye as the Chargers try to spring a Thursday night spoiler | 🏈 NFL • Week 15 | SF 12-1 • LAC 2-11 | 🏟️ SoFi Stadium | 📺 Prime Video | 🕒 Thu 17 Dec 8:15 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261215044500 +0000" stop="20261215060000 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
+  <programme start="20261218044500 +0000" stop="20261218060000 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 15 | 49ers @ Chargers | Scheduled for Thu 17 Dec 8:15 PM EST. | No confirmed result in this guide update.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
+  <programme start="20261218060000 +0000" stop="20261218120000 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 15 | 49ers @ Chargers | Scheduled for Thu 17 Dec 8:15 PM EST. | No confirmed result in this guide update.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
+  <programme start="20261218120000 +0000" stop="20261218170017 +0000" channel="teamarr-event-401873124">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 15 | 49ers @ Chargers | Scheduled for Thu 17 Dec 8:15 PM EST. | No confirmed result in this guide update.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216090020 +0000" channel="teamarr-event-401873123">
-    <title lang="en">FINAL: Steelers 9 – Jaguars 27</title>
-    <desc lang="en">Pittsburgh Steelers 9, Jacksonville Jaguars 27. Final. Score checked 2026-12-15 12:40 UTC.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/PittsburghSteelers/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
