@@ -1,73 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873125">
-    <display-name>Seattle Seahawks @ Philadelphia Eagles</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </channel>
   <channel id="teamarr-event-401873126">
     <display-name>Chicago Bears @ Buffalo Bills</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/ChicagoBears/BuffaloBills/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261219110015 +0000" stop="20261219170000 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Tonight @ 5:00 PM EST</title>
-    <desc lang="en">📰 Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles | 🏈 NFL • Week 15 | SEA 8-5 • PHI 4-9 | 🏟️ Lincoln Financial Field | 📺 Fox | 🕒 Sat 19 Dec 5:00 PM EST | 🎲 SEA -11.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219220000 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Tonight @ 5:00 PM EST</title>
-    <desc lang="en">📰 Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles | 🏈 NFL • Week 15 | SEA 8-5 • PHI 4-9 | 🏟️ Lincoln Financial Field | 📺 Fox | 🕒 Sat 19 Dec 5:00 PM EST | 🎲 SEA -11.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261220013000 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Seattle Seahawks @ Philadelphia Eagles</title>
-    <desc lang="en">📰 Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles | 🏈 NFL • Week 15 | SEA 8-5 • PHI 4-9 | 🏟️ Lincoln Financial Field | 📺 Fox | 🕒 Sat 19 Dec 5:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220060000 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Seahawks @ Eagles | Scheduled for Sat 19 Dec 5:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Seahawks @ Eagles | Scheduled for Sat 19 Dec 5:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220170015 +0000" channel="teamarr-event-401873125">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Seahawks @ Eagles | Scheduled for Sat 19 Dec 5:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/SeattleSeahawks/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261219110015 +0000" stop="20261219170000 +0000" channel="teamarr-event-401873126">
+  <programme start="20261219210041 +0000" stop="20261219230000 +0000" channel="teamarr-event-401873126">
     <title lang="en">Tonight @ 8:20 PM EST</title>
-    <desc lang="en">📰 Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams | 🏈 NFL • Week 15 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST | 🎲 BUF -3 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ChicagoBears/BuffaloBills/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="teamarr-event-401873126">
-    <title lang="en">Tonight @ 8:20 PM EST</title>
-    <desc lang="en">📰 Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams | 🏈 NFL • Week 15 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST | 🎲 BUF -3 (DraftKings)</desc>
+    <desc lang="en">🏈 NFL • Week 15 | CHI 11-2 • BUF 11-2 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -75,7 +14,7 @@
   </programme>
   <programme start="20261219230000 +0000" stop="20261220012000 +0000" channel="teamarr-event-401873126">
     <title lang="en">Tonight @ 8:20 PM EST</title>
-    <desc lang="en">📰 Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams | 🏈 NFL • Week 15 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST | 🎲 BUF -3 (DraftKings)</desc>
+    <desc lang="en">🏈 NFL • Week 15 | CHI 11-2 • BUF 11-2 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -83,7 +22,7 @@
   </programme>
   <programme start="20261220012000 +0000" stop="20261220045000 +0000" channel="teamarr-event-401873126">
     <title lang="en">Chicago Bears @ Buffalo Bills</title>
-    <desc lang="en">📰 Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams | 🏈 NFL • Week 15 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST</desc>
+    <desc lang="en">🏈 NFL • Week 15 | CHI 11-2 • BUF 11-2 | 🏟️ Highmark Stadium | 📺 CBS | 🕒 Sat 19 Dec 8:20 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
@@ -106,7 +45,23 @@
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/ChicagoBears/BuffaloBills/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220120000 +0000" stop="20261220170015 +0000" channel="teamarr-event-401873126">
+  <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873126">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 15 | Bears @ Bills | Scheduled for Sat 19 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ChicagoBears/BuffaloBills/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873126">
+    <title lang="en">Result pending</title>
+    <desc lang="en">🏈 NFL • Week 15 | Bears @ Bills | Scheduled for Sat 19 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ChicagoBears/BuffaloBills/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221030041 +0000" channel="teamarr-event-401873126">
     <title lang="en">Result pending</title>
     <desc lang="en">🏈 NFL • Week 15 | Bears @ Bills | Scheduled for Sat 19 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
     <category lang="en">Sports</category>
