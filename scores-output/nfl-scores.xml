@@ -1,36 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873127">
-    <display-name>Atlanta Falcons @ Washington Commanders</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </channel>
   <channel id="teamarr-event-401873128">
     <display-name>Baltimore Ravens @ Pittsburgh Steelers</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873129">
-    <display-name>Cincinnati Bengals @ Carolina Panthers</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873130">
-    <display-name>Cleveland Browns @ New York Giants</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873131">
-    <display-name>Indianapolis Colts @ Tennessee Titans</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873132">
-    <display-name>Jacksonville Jaguars @ Houston Texans</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873133">
-    <display-name>Miami Dolphins @ Green Bay Packers</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </channel>
-  <channel id="teamarr-event-401873134">
-    <display-name>New Orleans Saints @ Tampa Bay Buccaneers</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
   </channel>
   <channel id="teamarr-event-401873135">
     <display-name>New York Jets @ Arizona Cardinals</display-name>
@@ -48,66 +20,9 @@
     <display-name>Detroit Lions @ Minnesota Vikings</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/DetroitLions/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873127">
+  <programme start="20261220150019 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873128">
     <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game | 🏈 NFL • Week 15 | ATL 3-10 • WSH 6-6-1 | 🏟️ Northwest Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 WSH -5.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game | 🏈 NFL • Week 15 | ATL 3-10 • WSH 6-6-1 | 🏟️ Northwest Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 WSH -5.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Atlanta Falcons @ Washington Commanders</title>
-    <desc lang="en">📰 Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game | 🏈 NFL • Week 15 | ATL 3-10 • WSH 6-6-1 | 🏟️ Northwest Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Falcons @ Commanders | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Falcons @ Commanders | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Falcons @ Commanders | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873127">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Falcons @ Commanders | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/AtlantaFalcons/WashingtonCommanders/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873128">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Steelers and Ravens face off with new faces on the sideline, but the same old intensity | 🏈 NFL • Week 15 | BAL 4-9 • PIT 8-5 | 🏟️ Acrisure Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 PIT -2.5 (DraftKings)</desc>
+    <desc lang="en">📰 Steelers and Ravens face off with new faces on the sideline, but the same old intensity | 🏈 NFL • Week 15 | BAL 4-9 • PIT 8-5 | 🏟️ Acrisure Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -115,7 +30,7 @@
   </programme>
   <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873128">
     <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Steelers and Ravens face off with new faces on the sideline, but the same old intensity | 🏈 NFL • Week 15 | BAL 4-9 • PIT 8-5 | 🏟️ Acrisure Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 PIT -2.5 (DraftKings)</desc>
+    <desc lang="en">📰 Steelers and Ravens face off with new faces on the sideline, but the same old intensity | 🏈 NFL • Week 15 | BAL 4-9 • PIT 8-5 | 🏟️ Acrisure Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -131,382 +46,48 @@
     <live />
   </programme>
   <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873128">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873128">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873128">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873128">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="teamarr-event-401873128">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend | 🏈 NFL • Week 15 | CIN 9-4 • CAR 7-6 | 🏟️ Bank of America Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 CIN -3.5 (DraftKings)</desc>
+  <programme start="20261221180000 +0000" stop="20261221210019 +0000" channel="teamarr-event-401873128">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Ravens @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend | 🏈 NFL • Week 15 | CIN 9-4 • CAR 7-6 | 🏟️ Bank of America Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 CIN -3.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Cincinnati Bengals @ Carolina Panthers</title>
-    <desc lang="en">📰 Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend | 🏈 NFL • Week 15 | CIN 9-4 • CAR 7-6 | 🏟️ Bank of America Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Bengals @ Panthers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Bengals @ Panthers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Bengals @ Panthers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873129">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Bengals @ Panthers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/CarolinaPanthers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position | 🏈 NFL • Week 15 | CLE 8-5 • NYG 7-5-1 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 NYG -2.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position | 🏈 NFL • Week 15 | CLE 8-5 • NYG 7-5-1 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 NYG -2.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Cleveland Browns @ New York Giants</title>
-    <desc lang="en">📰 Harbaugh and Monken reunite when Giants host Browns with both teams in playoff position | 🏈 NFL • Week 15 | CLE 8-5 • NYG 7-5-1 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Browns @ Giants | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Browns @ Giants | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Browns @ Giants | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873130">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Browns @ Giants | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/NewYorkGiants/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Titans chase a rare Colts sweep as both teams fight through rough seasons | 🏈 NFL • Week 15 | IND 4-9 • TEN 2-11 | 🏟️ Nissan Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 TEN -1.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Titans chase a rare Colts sweep as both teams fight through rough seasons | 🏈 NFL • Week 15 | IND 4-9 • TEN 2-11 | 🏟️ Nissan Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 TEN -1.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Indianapolis Colts @ Tennessee Titans</title>
-    <desc lang="en">📰 Titans chase a rare Colts sweep as both teams fight through rough seasons | 🏈 NFL • Week 15 | IND 4-9 • TEN 2-11 | 🏟️ Nissan Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Colts @ Titans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Colts @ Titans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Colts @ Titans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873131">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Colts @ Titans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/IndianapolisColts/TennesseeTitans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Playing without QB Trevor Lawrence, Jaguars try to clinch another AFC South title at Texans | 🏈 NFL • Week 15 | JAX 9-4 • HOU 5-8 | 🏟️ Reliant Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 HOU -3.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Playing without QB Trevor Lawrence, Jaguars try to clinch another AFC South title at Texans | 🏈 NFL • Week 15 | JAX 9-4 • HOU 5-8 | 🏟️ Reliant Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 HOU -3.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Jacksonville Jaguars @ Houston Texans</title>
-    <desc lang="en">📰 Playing without QB Trevor Lawrence, Jaguars try to clinch another AFC South title at Texans | 🏈 NFL • Week 15 | JAX 9-4 • HOU 5-8 | 🏟️ Reliant Stadium | 📺 CBS | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jaguars @ Texans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jaguars @ Texans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jaguars @ Texans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873132">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jaguars @ Texans | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/HoustonTexans/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins | 🏈 NFL • Week 15 | MIA 1-12 • GB 7-6 | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 GB -13.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins | 🏈 NFL • Week 15 | MIA 1-12 • GB 7-6 | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 GB -13.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Miami Dolphins @ Green Bay Packers</title>
-    <desc lang="en">📰 Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins | 🏈 NFL • Week 15 | MIA 1-12 • GB 7-6 | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Dolphins @ Packers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Dolphins @ Packers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Dolphins @ Packers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873133">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Dolphins @ Packers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/MiamiDolphins/GreenBayPackers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints | 🏈 NFL • Week 15 | NO 3-10 • TB 5-8 | 🏟️ Raymond James Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 TB -6.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Today @ 1:00 PM EST</title>
-    <desc lang="en">📰 Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints | 🏈 NFL • Week 15 | NO 3-10 • TB 5-8 | 🏟️ Raymond James Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST | 🎲 TB -6.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">New Orleans Saints @ Tampa Bay Buccaneers</title>
-    <desc lang="en">📰 Buccaneers don't expect to have Irving as they chase playoff spot vs. spoiler-minded Saints | 🏈 NFL • Week 15 | NO 3-10 • TB 5-8 | 🏟️ Raymond James Stadium | 📺 Fox | 🕒 Sun 20 Dec 1:00 PM EST</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-    <live />
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Saints @ Buccaneers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Saints @ Buccaneers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Saints @ Buccaneers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873134">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Saints @ Buccaneers | Scheduled for Sun 20 Dec 1:00 PM EST. | No confirmed result in this guide update.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewOrleansSaints/TampaBayBuccaneers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873135">
+  <programme start="20261220150019 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873135">
     <title lang="en">Today @ 4:05 PM EST</title>
-    <desc lang="en">📰 After a big win and long break, Cardinals look to continue momentum vs. the Jets | 🏈 NFL • Week 15 | NYJ 4-9 • ARI 4-9 | 🏟️ State Farm Stadium | 📺 Fox | 🕒 Sun 20 Dec 4:05 PM EST | 🎲 NYJ -4.5 (DraftKings)</desc>
+    <desc lang="en">📰 After a big win and long break, Cardinals look to continue momentum vs. the Jets | 🏈 NFL • Week 15 | NYJ 4-9 • ARI 4-9 | 🏟️ State Farm Stadium | 📺 Fox | 🕒 Sun 20 Dec 4:05 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -514,7 +95,7 @@
   </programme>
   <programme start="20261220170000 +0000" stop="20261220210500 +0000" channel="teamarr-event-401873135">
     <title lang="en">Today @ 4:05 PM EST</title>
-    <desc lang="en">📰 After a big win and long break, Cardinals look to continue momentum vs. the Jets | 🏈 NFL • Week 15 | NYJ 4-9 • ARI 4-9 | 🏟️ State Farm Stadium | 📺 Fox | 🕒 Sun 20 Dec 4:05 PM EST | 🎲 NYJ -4.5 (DraftKings)</desc>
+    <desc lang="en">📰 After a big win and long break, Cardinals look to continue momentum vs. the Jets | 🏈 NFL • Week 15 | NYJ 4-9 • ARI 4-9 | 🏟️ State Farm Stadium | 📺 Fox | 🕒 Sun 20 Dec 4:05 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -530,32 +111,40 @@
     <live />
   </programme>
   <programme start="20261221003500 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873135">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals | Scheduled for Sun 20 Dec 4:05 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewYorkJets/ArizonaCardinals/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873135">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals | Scheduled for Sun 20 Dec 4:05 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewYorkJets/ArizonaCardinals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873135">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals | Scheduled for Sun 20 Dec 4:05 PM EST. | No confirmed result in this guide update.</desc>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="teamarr-event-401873135">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewYorkJets/ArizonaCardinals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873136">
+  <programme start="20261221180000 +0000" stop="20261221210019 +0000" channel="teamarr-event-401873135">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Jets @ Cardinals</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkJets/ArizonaCardinals/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261220150019 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873136">
     <title lang="en">Today @ 4:25 PM EST</title>
-    <desc lang="en">📰 Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment | 🏈 NFL • Week 15 | DAL 5-8 • LAR 7-6 | 🏟️ SoFi Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST | 🎲 LAR -3.5 (DraftKings)</desc>
+    <desc lang="en">📰 Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment | 🏈 NFL • Week 15 | DAL 5-8 • LAR 7-6 | 🏟️ SoFi Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -563,7 +152,7 @@
   </programme>
   <programme start="20261220170000 +0000" stop="20261220212500 +0000" channel="teamarr-event-401873136">
     <title lang="en">Today @ 4:25 PM EST</title>
-    <desc lang="en">📰 Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment | 🏈 NFL • Week 15 | DAL 5-8 • LAR 7-6 | 🏟️ SoFi Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST | 🎲 LAR -3.5 (DraftKings)</desc>
+    <desc lang="en">📰 Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment | 🏈 NFL • Week 15 | DAL 5-8 • LAR 7-6 | 🏟️ SoFi Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -579,32 +168,40 @@
     <live />
   </programme>
   <programme start="20261221005500 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873136">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873136">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873136">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="teamarr-event-401873136">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873137">
+  <programme start="20261221180000 +0000" stop="20261221210019 +0000" channel="teamarr-event-401873136">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Cowboys @ Rams</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/DallasCowboys/LosAngelesRams/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261220150019 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873137">
     <title lang="en">Today @ 4:25 PM EST</title>
-    <desc lang="en">📰 Broncos chase another AFC West title while Raiders seek a spark in rematch | 🏈 NFL • Week 15 | DEN 10-3 • LV 5-8 | 🏟️ Allegiant Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST | 🎲 DEN -6.5 (DraftKings)</desc>
+    <desc lang="en">📰 Broncos chase another AFC West title while Raiders seek a spark in rematch | 🏈 NFL • Week 15 | DEN 10-3 • LV 5-8 | 🏟️ Allegiant Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -612,7 +209,7 @@
   </programme>
   <programme start="20261220170000 +0000" stop="20261220212500 +0000" channel="teamarr-event-401873137">
     <title lang="en">Today @ 4:25 PM EST</title>
-    <desc lang="en">📰 Broncos chase another AFC West title while Raiders seek a spark in rematch | 🏈 NFL • Week 15 | DEN 10-3 • LV 5-8 | 🏟️ Allegiant Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST | 🎲 DEN -6.5 (DraftKings)</desc>
+    <desc lang="en">📰 Broncos chase another AFC West title while Raiders seek a spark in rematch | 🏈 NFL • Week 15 | DEN 10-3 • LV 5-8 | 🏟️ Allegiant Stadium | 📺 CBS | 🕒 Sun 20 Dec 4:25 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -628,30 +225,38 @@
     <live />
   </programme>
   <programme start="20261221005500 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873137">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DenverBroncos/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873137">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DenverBroncos/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873137">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders | Scheduled for Sun 20 Dec 4:25 PM EST. | No confirmed result in this guide update.</desc>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="teamarr-event-401873137">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DenverBroncos/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261220110015 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873138">
+  <programme start="20261221180000 +0000" stop="20261221210019 +0000" channel="teamarr-event-401873137">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Broncos @ Raiders</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/DenverBroncos/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261220150019 +0000" stop="20261220170000 +0000" channel="teamarr-event-401873138">
     <title lang="en">Tonight @ 8:20 PM EST</title>
     <desc lang="en">📰 Lions-Vikings clash kicks off a thrilling final stretch for the loaded NFC North | 🏈 NFL • Week 15 | DET 10-3 • MIN 10-3 | 🏟️ U.S. Bank Stadium | 📺 NBC | 🕒 Sun 20 Dec 8:20 PM EST | 🎲 MIN -3.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
@@ -685,24 +290,32 @@
     <live />
   </programme>
   <programme start="20261221045000 +0000" stop="20261221060000 +0000" channel="teamarr-event-401873138">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings | Scheduled for Sun 20 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DetroitLions/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="teamarr-event-401873138">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings | Scheduled for Sun 20 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/DetroitLions/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221170015 +0000" channel="teamarr-event-401873138">
-    <title lang="en">Result pending</title>
-    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings | Scheduled for Sun 20 Dec 8:20 PM EST. | No confirmed result in this guide update.</desc>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="teamarr-event-401873138">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/DetroitLions/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210019 +0000" channel="teamarr-event-401873138">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 15 | Lions @ Vikings</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
