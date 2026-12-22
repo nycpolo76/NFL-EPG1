@@ -4,25 +4,9 @@
     <display-name>New England Patriots @ Kansas City Chiefs</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261221150014 +0000" stop="20261221170000 +0000" channel="teamarr-event-401873139">
+  <programme start="20261221230016 +0000" stop="20261222011500 +0000" channel="teamarr-event-401873139">
     <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium | 🏈 NFL • Week 15 | NE 7-6 • KC 9-4 | 📺 ESPN, ABC | 🕒 Mon 21 Dec 8:15 PM EST | 🎲 KC -10.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221170000 +0000" stop="20261221230000 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium | 🏈 NFL • Week 15 | NE 7-6 • KC 9-4 | 📺 ESPN, ABC | 🕒 Mon 21 Dec 8:15 PM EST | 🎲 KC -10.5 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261221230000 +0000" stop="20261222011500 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium | 🏈 NFL • Week 15 | NE 7-6 • KC 9-4 | 📺 ESPN, ABC | 🕒 Mon 21 Dec 8:15 PM EST | 🎲 KC -10.5 (DraftKings)</desc>
+    <desc lang="en">🏈 Kickoff: Dec 21 @ 8:15 PM EST. Arrowhead Stadium, Kansas City, MO ESPN, ABC</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -30,7 +14,7 @@
   </programme>
   <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="teamarr-event-401873139">
     <title lang="en">New England Patriots @ Kansas City Chiefs</title>
-    <desc lang="en">📰 Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead Stadium | 🏈 NFL • Week 15 | NE 7-6 • KC 9-4 | 📺 ESPN, ABC | 🕒 Mon 21 Dec 8:15 PM EST</desc>
+    <desc lang="en">🏈 Tommy DeVito threw a touchdown pass to Hunter Henry with eight seconds to go, capping a wild comeback by the New England Patriots in the closing minutes to beat the Kansas City Chiefs 23-20 on Monday night and give their postseason hopes a big boost. | 🏁 FINAL: NE 23 - KC 20</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
@@ -38,32 +22,40 @@
     <live />
   </programme>
   <programme start="20261222044500 +0000" stop="20261222060000 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 15 | Patriots @ Chiefs</desc>
+    <title lang="en">FINAL: Patriots 23 – Chiefs 20</title>
+    <desc lang="en">New England Patriots 23, Kansas City Chiefs 20. Final. Score checked 2026-12-22 06:41 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261222060000 +0000" stop="20261222120000 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 15 | Patriots @ Chiefs</desc>
+    <title lang="en">FINAL: Patriots 23 – Chiefs 20</title>
+    <desc lang="en">New England Patriots 23, Kansas City Chiefs 20. Final. Score checked 2026-12-22 06:41 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
   </programme>
   <programme start="20261222120000 +0000" stop="20261222180000 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 15 | Patriots @ Chiefs</desc>
+    <title lang="en">FINAL: Patriots 23 – Chiefs 20</title>
+    <desc lang="en">New England Patriots 23, Kansas City Chiefs 20. Final. Score checked 2026-12-22 06:41 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261222180000 +0000" stop="20261222210014 +0000" channel="teamarr-event-401873139">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 15 | Patriots @ Chiefs</desc>
+  <programme start="20261222180000 +0000" stop="20261223000000 +0000" channel="teamarr-event-401873139">
+    <title lang="en">FINAL: Patriots 23 – Chiefs 20</title>
+    <desc lang="en">New England Patriots 23, Kansas City Chiefs 20. Final. Score checked 2026-12-22 06:41 UTC.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223050016 +0000" channel="teamarr-event-401873139">
+    <title lang="en">FINAL: Patriots 23 – Chiefs 20</title>
+    <desc lang="en">New England Patriots 23, Kansas City Chiefs 20. Final. Score checked 2026-12-22 06:41 UTC.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
