@@ -1,72 +1,178 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873140">
-    <display-name>Houston Texans @ Philadelphia Eagles</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873141">
+    <display-name>Green Bay Packers @ Chicago Bears</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261224190020 +0000" stop="20261224230000 +0000" channel="teamarr-event-401873140">
-    <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race | 🏈 NFL • Week 16 | HOU 5-9 • PHI 4-10 | 🏟️ Lincoln Financial Field | 📺 Prime Video | 🕒 Thu 24 Dec 8:15 PM EST</desc>
+  <channel id="teamarr-event-401873142">
+    <display-name>Buffalo Bills @ Denver Broncos</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873143">
+    <display-name>Los Angeles Rams @ Seattle Seahawks</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <programme start="20261225110015 +0000" stop="20261225170000 +0000" channel="teamarr-event-401873141">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Packers-Bears rivalry has a different look for the second meeting of the season | 🏈 NFL • Week 16 | GB 8-6 • CHI 11-3 | 🏟️ Soldier Field | 📺 Netflix | 🕒 Fri 25 Dec 1:00 PM EST | 🎲 CHI -3.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261224230000 +0000" stop="20261225011500 +0000" channel="teamarr-event-401873140">
-    <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race | 🏈 NFL • Week 16 | HOU 5-9 • PHI 4-10 | 🏟️ Lincoln Financial Field | 📺 Prime Video | 🕒 Thu 24 Dec 8:15 PM EST</desc>
+  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="teamarr-event-401873141">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Packers-Bears rivalry has a different look for the second meeting of the season | 🏈 NFL • Week 16 | GB 8-6 • CHI 11-3 | 🏟️ Soldier Field | 📺 Netflix | 🕒 Fri 25 Dec 1:00 PM EST | 🎲 CHI -3.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="teamarr-event-401873140">
-    <title lang="en">Houston Texans @ Philadelphia Eagles</title>
-    <desc lang="en">📰 Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race | 🏈 NFL • Week 16 | HOU 5-9 • PHI 4-10 | 🏟️ Lincoln Financial Field | 📺 Prime Video | 🕒 Thu 24 Dec 8:15 PM EST</desc>
+  <programme start="20261225180000 +0000" stop="20261225213000 +0000" channel="teamarr-event-401873141">
+    <title lang="en">Green Bay Packers @ Chicago Bears</title>
+    <desc lang="en">📰 Packers-Bears rivalry has a different look for the second meeting of the season | 🏈 NFL • Week 16 | GB 8-6 • CHI 11-3 | 🏟️ Soldier Field | 📺 Netflix | 🕒 Fri 25 Dec 1:00 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261225044500 +0000" stop="20261225060000 +0000" channel="teamarr-event-401873140">
+  <programme start="20261225213000 +0000" stop="20261226000000 +0000" channel="teamarr-event-401873141">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Texans @ Eagles</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Packers @ Bears</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225120000 +0000" channel="teamarr-event-401873140">
+  <programme start="20261226000000 +0000" stop="20261226060000 +0000" channel="teamarr-event-401873141">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Texans @ Eagles</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Packers @ Bears</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225180000 +0000" channel="teamarr-event-401873140">
+  <programme start="20261226060000 +0000" stop="20261226120000 +0000" channel="teamarr-event-401873141">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Texans @ Eagles</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Packers @ Bears</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226000000 +0000" channel="teamarr-event-401873140">
+  <programme start="20261226120000 +0000" stop="20261226170015 +0000" channel="teamarr-event-401873141">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Texans @ Eagles</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Packers @ Bears</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/GreenBayPackers/ChicagoBears/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226010020 +0000" channel="teamarr-event-401873140">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Texans @ Eagles</desc>
+  <programme start="20261225110015 +0000" stop="20261225170000 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Today @ 4:30 PM EST</title>
+    <desc lang="en">📰 A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again | 🏈 NFL • Week 16 | BUF 12-2 • DEN 11-3 | 🏟️ Empower Field at Mile High | 📺 Netflix | 🕒 Fri 25 Dec 4:30 PM EST | 🎲 BUF -3 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/HoustonTexans/PhiladelphiaEagles/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225213000 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Today @ 4:30 PM EST</title>
+    <desc lang="en">📰 A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again | 🏈 NFL • Week 16 | BUF 12-2 • DEN 11-3 | 🏟️ Empower Field at Mile High | 📺 Netflix | 🕒 Fri 25 Dec 4:30 PM EST | 🎲 BUF -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Buffalo Bills @ Denver Broncos</title>
+    <desc lang="en">📰 A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again | 🏈 NFL • Week 16 | BUF 12-2 • DEN 11-3 | 🏟️ Empower Field at Mile High | 📺 Netflix | 🕒 Fri 25 Dec 4:30 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226060000 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Bills @ Broncos</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226120000 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Bills @ Broncos</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226170015 +0000" channel="teamarr-event-401873142">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Bills @ Broncos</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/BuffaloBills/DenverBroncos/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261225110015 +0000" stop="20261225170000 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Tonight @ 8:15 PM EST</title>
+    <desc lang="en">📰 Seahawks and Rams set for Christmas Day showdown with playoff implications | 🏈 NFL • Week 16 | LAR 8-6 • SEA 9-5 | 🏟️ Lumen Field | 📺 Fox | 🕒 Fri 25 Dec 8:15 PM EST | 🎲 SEA -3.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225230000 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Tonight @ 8:15 PM EST</title>
+    <desc lang="en">📰 Seahawks and Rams set for Christmas Day showdown with playoff implications | 🏈 NFL • Week 16 | LAR 8-6 • SEA 9-5 | 🏟️ Lumen Field | 📺 Fox | 🕒 Fri 25 Dec 8:15 PM EST | 🎲 SEA -3.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226011500 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Tonight @ 8:15 PM EST</title>
+    <desc lang="en">📰 Seahawks and Rams set for Christmas Day showdown with playoff implications | 🏈 NFL • Week 16 | LAR 8-6 • SEA 9-5 | 🏟️ Lumen Field | 📺 Fox | 🕒 Fri 25 Dec 8:15 PM EST | 🎲 SEA -3.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226044500 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Los Angeles Rams @ Seattle Seahawks</title>
+    <desc lang="en">📰 Seahawks and Rams set for Christmas Day showdown with playoff implications | 🏈 NFL • Week 16 | LAR 8-6 • SEA 9-5 | 🏟️ Lumen Field | 📺 Fox | 🕒 Fri 25 Dec 8:15 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261226044500 +0000" stop="20261226060000 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Rams @ Seahawks</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226120000 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Rams @ Seahawks</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226170015 +0000" channel="teamarr-event-401873143">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Rams @ Seahawks</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesRams/SeattleSeahawks/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
