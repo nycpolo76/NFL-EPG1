@@ -8,9 +8,9 @@
     <display-name>Washington Commanders @ Minnesota Vikings</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261226110020 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873145">
+  <programme start="20261226150013 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873145">
     <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST | 🎲 CIN -9.5 (DraftKings)</desc>
+    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -18,7 +18,7 @@
   </programme>
   <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="teamarr-event-401873145">
     <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST | 🎲 CIN -9.5 (DraftKings)</desc>
+    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
@@ -49,7 +49,7 @@
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227120000 +0000" stop="20261227170020 +0000" channel="teamarr-event-401873145">
+  <programme start="20261227120000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873145">
     <title lang="en">Game Has Ended</title>
     <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
     <category lang="en">Sports</category>
@@ -57,7 +57,15 @@
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226110020 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873147">
+  <programme start="20261227180000 +0000" stop="20261227210013 +0000" channel="teamarr-event-401873145">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261226150013 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873147">
     <title lang="en">Tonight @ 8:00 PM EST</title>
     <desc lang="en">📰 Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders | 🏈 NFL • Week 16 | WSH 6-7-1 • MIN 10-4 | 🏟️ U.S. Bank Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 8:00 PM EST | 🎲 MIN -7 (DraftKings)</desc>
     <category lang="en">Sports</category>
@@ -106,7 +114,15 @@
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227120000 +0000" stop="20261227170020 +0000" channel="teamarr-event-401873147">
+  <programme start="20261227120000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873147">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210013 +0000" channel="teamarr-event-401873147">
     <title lang="en">Game Has Ended</title>
     <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
     <category lang="en">Sports</category>
