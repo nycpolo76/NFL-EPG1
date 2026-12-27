@@ -1,133 +1,536 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873145">
-    <display-name>Cincinnati Bengals @ Indianapolis Colts</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873144">
+    <display-name>Carolina Panthers @ Pittsburgh Steelers</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <channel id="teamarr-event-401873147">
-    <display-name>Washington Commanders @ Minnesota Vikings</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873146">
+    <display-name>Tampa Bay Buccaneers @ Atlanta Falcons</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261226150013 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873145">
-    <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST</desc>
+  <channel id="teamarr-event-401873148">
+    <display-name>Arizona Cardinals @ New Orleans Saints</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873149">
+    <display-name>Cleveland Browns @ Baltimore Ravens</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873150">
+    <display-name>Los Angeles Chargers @ Miami Dolphins</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873151">
+    <display-name>New England Patriots @ New York Jets</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873152">
+    <display-name>Tennessee Titans @ Las Vegas Raiders</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873153">
+    <display-name>San Francisco 49ers @ Kansas City Chiefs</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <channel id="teamarr-event-401873154">
+    <display-name>Jacksonville Jaguars @ Dallas Cowboys</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </channel>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873144">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh | 🏈 NFL • Week 16 | CAR 8-6 • PIT 8-5-1 | 🏟️ Acrisure Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 CAR -3 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="teamarr-event-401873145">
-    <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST</desc>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873144">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh | 🏈 NFL • Week 16 | CAR 8-6 • PIT 8-5-1 | 🏟️ Acrisure Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 CAR -3 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226213000 +0000" stop="20261227010000 +0000" channel="teamarr-event-401873145">
-    <title lang="en">Cincinnati Bengals @ Indianapolis Colts</title>
-    <desc lang="en">📰 Bengals see Week 16 matchup against Colts as the start of their playoff drive | 🏈 NFL • Week 16 | CIN 9-5 • IND 4-10 | 🏟️ Lucas Oil Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 4:30 PM EST</desc>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873144">
+    <title lang="en">Carolina Panthers @ Pittsburgh Steelers</title>
+    <desc lang="en">📰 Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh | 🏈 NFL • Week 16 | CAR 8-6 • PIT 8-5-1 | 🏟️ Acrisure Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261227010000 +0000" stop="20261227060000 +0000" channel="teamarr-event-401873145">
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873144">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Panthers @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227060000 +0000" stop="20261227120000 +0000" channel="teamarr-event-401873145">
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873144">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Panthers @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227120000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873145">
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873144">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Panthers @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227180000 +0000" stop="20261227210013 +0000" channel="teamarr-event-401873145">
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873144">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Bengals @ Colts</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Panthers @ Steelers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/CincinnatiBengals/IndianapolisColts/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/CarolinaPanthers/PittsburghSteelers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226150013 +0000" stop="20261226170000 +0000" channel="teamarr-event-401873147">
-    <title lang="en">Tonight @ 8:00 PM EST</title>
-    <desc lang="en">📰 Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders | 🏈 NFL • Week 16 | WSH 6-7-1 • MIN 10-4 | 🏟️ U.S. Bank Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 8:00 PM EST | 🎲 MIN -7 (DraftKings)</desc>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873146">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027 | 🏈 NFL • Week 16 | TB 5-9 • ATL 4-10 | 🏟️ Mercedes-Benz Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 TB -3 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226230000 +0000" channel="teamarr-event-401873147">
-    <title lang="en">Tonight @ 8:00 PM EST</title>
-    <desc lang="en">📰 Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders | 🏈 NFL • Week 16 | WSH 6-7-1 • MIN 10-4 | 🏟️ U.S. Bank Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 8:00 PM EST | 🎲 MIN -7 (DraftKings)</desc>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873146">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027 | 🏈 NFL • Week 16 | TB 5-9 • ATL 4-10 | 🏟️ Mercedes-Benz Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 TB -3 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="teamarr-event-401873147">
-    <title lang="en">Tonight @ 8:00 PM EST</title>
-    <desc lang="en">📰 Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders | 🏈 NFL • Week 16 | WSH 6-7-1 • MIN 10-4 | 🏟️ U.S. Bank Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 8:00 PM EST | 🎲 MIN -7 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227043000 +0000" channel="teamarr-event-401873147">
-    <title lang="en">Washington Commanders @ Minnesota Vikings</title>
-    <desc lang="en">📰 Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders | 🏈 NFL • Week 16 | WSH 6-7-1 • MIN 10-4 | 🏟️ U.S. Bank Stadium | 📺 NFL Net | 🕒 Sat 26 Dec 8:00 PM EST</desc>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873146">
+    <title lang="en">Tampa Bay Buccaneers @ Atlanta Falcons</title>
+    <desc lang="en">📰 Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027 | 🏈 NFL • Week 16 | TB 5-9 • ATL 4-10 | 🏟️ Mercedes-Benz Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261227043000 +0000" stop="20261227060000 +0000" channel="teamarr-event-401873147">
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873146">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Buccaneers @ Falcons</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227060000 +0000" stop="20261227120000 +0000" channel="teamarr-event-401873147">
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873146">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Buccaneers @ Falcons</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227120000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873147">
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873146">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Buccaneers @ Falcons</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261227180000 +0000" stop="20261227210013 +0000" channel="teamarr-event-401873147">
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873146">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Commanders @ Vikings</desc>
+    <desc lang="en">🏈 NFL • Week 16 | Buccaneers @ Falcons</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/MinnesotaVikings/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/TampaBayBuccaneers/AtlantaFalcons/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Saints QB Rattler looks to continue his recent ascent vs. the Cardinals and rookie Beck | 🏈 NFL • Week 16 | ARI 4-10 • NO 4-10 | 🏟️ Caesars Superdome | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 NO -7.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Saints QB Rattler looks to continue his recent ascent vs. the Cardinals and rookie Beck | 🏈 NFL • Week 16 | ARI 4-10 • NO 4-10 | 🏟️ Caesars Superdome | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 NO -7.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Arizona Cardinals @ New Orleans Saints</title>
+    <desc lang="en">📰 Saints QB Rattler looks to continue his recent ascent vs. the Cardinals and rookie Beck | 🏈 NFL • Week 16 | ARI 4-10 • NO 4-10 | 🏟️ Caesars Superdome | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Cardinals @ Saints</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Cardinals @ Saints</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Cardinals @ Saints</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873148">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Cardinals @ Saints</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ArizonaCardinals/NewOrleansSaints/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens | 🏈 NFL • Week 16 | CLE 8-6 • BAL 4-9-1 | 🏟️ M&amp;T Bank Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 BAL -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens | 🏈 NFL • Week 16 | CLE 8-6 • BAL 4-9-1 | 🏟️ M&amp;T Bank Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 BAL -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Cleveland Browns @ Baltimore Ravens</title>
+    <desc lang="en">📰 Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens | 🏈 NFL • Week 16 | CLE 8-6 • BAL 4-9-1 | 🏟️ M&amp;T Bank Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Browns @ Ravens</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Browns @ Ravens</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Browns @ Ravens</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873149">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Browns @ Ravens</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/ClevelandBrowns/BaltimoreRavens/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Dolphins, Chargers set to play Sunday in a game with big draft implications | 🏈 NFL • Week 16 | LAC 2-12 • MIA 1-13 | 🏟️ Hard Rock Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 LAC -4.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Dolphins, Chargers set to play Sunday in a game with big draft implications | 🏈 NFL • Week 16 | LAC 2-12 • MIA 1-13 | 🏟️ Hard Rock Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 LAC -4.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Los Angeles Chargers @ Miami Dolphins</title>
+    <desc lang="en">📰 Dolphins, Chargers set to play Sunday in a game with big draft implications | 🏈 NFL • Week 16 | LAC 2-12 • MIA 1-13 | 🏟️ Hard Rock Stadium | 📺 Fox | 🕒 Sun 27 Dec 1:00 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Chargers @ Dolphins</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Chargers @ Dolphins</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Chargers @ Dolphins</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873150">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Chargers @ Dolphins</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/LosAngelesChargers/MiamiDolphins/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets | 🏈 NFL • Week 16 | NE 8-6 • NYJ 5-9 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 NYJ -2.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Today @ 1:00 PM EST</title>
+    <desc lang="en">📰 Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets | 🏈 NFL • Week 16 | NE 8-6 • NYJ 5-9 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST | 🎲 NYJ -2.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">New England Patriots @ New York Jets</title>
+    <desc lang="en">📰 Tommy DeVito and Patriots will try to keep playoff push going when they face Geno Smith and Jets | 🏈 NFL • Week 16 | NE 8-6 • NYJ 5-9 | 🏟️ MetLife Stadium | 📺 CBS | 🕒 Sun 27 Dec 1:00 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Patriots @ Jets</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Patriots @ Jets</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Patriots @ Jets</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873151">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Patriots @ Jets</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/NewEnglandPatriots/NewYorkJets/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Today @ 4:05 PM EST</title>
+    <desc lang="en">📰 Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs | 🏈 NFL • Week 16 | TEN 3-11 • LV 5-9 | 🏟️ Allegiant Stadium | 📺 Fox | 🕒 Sun 27 Dec 4:05 PM EST | 🎲 LV -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227210500 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Today @ 4:05 PM EST</title>
+    <desc lang="en">📰 Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs | 🏈 NFL • Week 16 | TEN 3-11 • LV 5-9 | 🏟️ Allegiant Stadium | 📺 Fox | 🕒 Sun 27 Dec 4:05 PM EST | 🎲 LV -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261228003500 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Tennessee Titans @ Las Vegas Raiders</title>
+    <desc lang="en">📰 Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs | 🏈 NFL • Week 16 | TEN 3-11 • LV 5-9 | 🏟️ Allegiant Stadium | 📺 Fox | 🕒 Sun 27 Dec 4:05 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261228003500 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Titans @ Raiders</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Titans @ Raiders</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873152">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Titans @ Raiders</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/TennesseeTitans/LasVegasRaiders/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873153">
+    <title lang="en">Today @ 4:25 PM EST</title>
+    <desc lang="en">📰 49ers can make their postseason path easier by finally beating their nemesis, the Chiefs | 🏈 NFL • Week 16 | SF 13-1 • KC 9-5 | 🏟️ Arrowhead Stadium | 📺 CBS | 🕒 Sun 27 Dec 4:25 PM EST | 🎲 SF -2.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227212500 +0000" channel="teamarr-event-401873153">
+    <title lang="en">Today @ 4:25 PM EST</title>
+    <desc lang="en">📰 49ers can make their postseason path easier by finally beating their nemesis, the Chiefs | 🏈 NFL • Week 16 | SF 13-1 • KC 9-5 | 🏟️ Arrowhead Stadium | 📺 CBS | 🕒 Sun 27 Dec 4:25 PM EST | 🎲 SF -2.5 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228005500 +0000" channel="teamarr-event-401873153">
+    <title lang="en">San Francisco 49ers @ Kansas City Chiefs</title>
+    <desc lang="en">📰 49ers can make their postseason path easier by finally beating their nemesis, the Chiefs | 🏈 NFL • Week 16 | SF 13-1 • KC 9-5 | 🏟️ Arrowhead Stadium | 📺 CBS | 🕒 Sun 27 Dec 4:25 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261228005500 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873153">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | 49ers @ Chiefs</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873153">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | 49ers @ Chiefs</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873153">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | 49ers @ Chiefs</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/SanFrancisco49ers/KansasCityChiefs/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227110019 +0000" stop="20261227170000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Tonight @ 8:20 PM EST</title>
+    <desc lang="en">📰 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys | 🏈 NFL • Week 16 | JAX 10-4 • DAL 5-9 | 🏟️ AT&amp;T Stadium | 📺 NBC | 🕒 Sun 27 Dec 8:20 PM EST | 🎲 JAX -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227230000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Tonight @ 8:20 PM EST</title>
+    <desc lang="en">📰 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys | 🏈 NFL • Week 16 | JAX 10-4 • DAL 5-9 | 🏟️ AT&amp;T Stadium | 📺 NBC | 🕒 Sun 27 Dec 8:20 PM EST | 🎲 JAX -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261227230000 +0000" stop="20261228012000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Tonight @ 8:20 PM EST</title>
+    <desc lang="en">📰 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys | 🏈 NFL • Week 16 | JAX 10-4 • DAL 5-9 | 🏟️ AT&amp;T Stadium | 📺 NBC | 🕒 Sun 27 Dec 8:20 PM EST | 🎲 JAX -3 (DraftKings)</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228045000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Jacksonville Jaguars @ Dallas Cowboys</title>
+    <desc lang="en">📰 Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys | 🏈 NFL • Week 16 | JAX 10-4 • DAL 5-9 | 🏟️ AT&amp;T Stadium | 📺 NBC | 🕒 Sun 27 Dec 8:20 PM EST</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">NFL Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+    <live />
+  </programme>
+  <programme start="20261228045000 +0000" stop="20261228060000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Jaguars @ Cowboys</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Jaguars @ Cowboys</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228170019 +0000" channel="teamarr-event-401873154">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 16 | Jaguars @ Cowboys</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/JacksonvilleJaguars/DallasCowboys/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
