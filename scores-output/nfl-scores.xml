@@ -1,72 +1,64 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="NFL Final Scores">
-  <channel id="teamarr-event-401873155">
-    <display-name>New York Giants @ Detroit Lions</display-name>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+  <channel id="teamarr-event-401873156">
+    <display-name>Baltimore Ravens @ Cincinnati Bengals</display-name>
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20261228150013 +0000" stop="20261228170000 +0000" channel="teamarr-event-401873155">
+  <programme start="20261231110014 +0000" stop="20261231170000 +0000" channel="teamarr-event-401873156">
     <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title | 🏈 NFL • Week 16 | NYG 8-5-1 • DET 11-3 | 🏟️ Ford Field | 📺 ESPN, ABC | 🕒 Mon 28 Dec 8:15 PM EST | 🎲 DET -7 (DraftKings)</desc>
+    <desc lang="en">📰 A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens | 🏈 NFL • Week 17 | BAL 5-9-1 • CIN 10-5 | 🏟️ Paycor Stadium | 📺 Prime Video | 🕒 Thu 31 Dec 8:15 PM EST | 🎲 CIN -10.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261228170000 +0000" stop="20261228230000 +0000" channel="teamarr-event-401873155">
+  <programme start="20261231170000 +0000" stop="20261231230000 +0000" channel="teamarr-event-401873156">
     <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title | 🏈 NFL • Week 16 | NYG 8-5-1 • DET 11-3 | 🏟️ Ford Field | 📺 ESPN, ABC | 🕒 Mon 28 Dec 8:15 PM EST | 🎲 DET -7 (DraftKings)</desc>
+    <desc lang="en">📰 A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens | 🏈 NFL • Week 17 | BAL 5-9-1 • CIN 10-5 | 🏟️ Paycor Stadium | 📺 Prime Video | 🕒 Thu 31 Dec 8:15 PM EST | 🎲 CIN -10.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261228230000 +0000" stop="20261229011500 +0000" channel="teamarr-event-401873155">
+  <programme start="20261231230000 +0000" stop="20270101011500 +0000" channel="teamarr-event-401873156">
     <title lang="en">Tonight @ 8:15 PM EST</title>
-    <desc lang="en">📰 Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title | 🏈 NFL • Week 16 | NYG 8-5-1 • DET 11-3 | 🏟️ Ford Field | 📺 ESPN, ABC | 🕒 Mon 28 Dec 8:15 PM EST | 🎲 DET -7 (DraftKings)</desc>
+    <desc lang="en">📰 A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens | 🏈 NFL • Week 17 | BAL 5-9-1 • CIN 10-5 | 🏟️ Paycor Stadium | 📺 Prime Video | 🕒 Thu 31 Dec 8:15 PM EST | 🎲 CIN -10.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="teamarr-event-401873155">
-    <title lang="en">New York Giants @ Detroit Lions</title>
-    <desc lang="en">📰 Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title | 🏈 NFL • Week 16 | NYG 8-5-1 • DET 11-3 | 🏟️ Ford Field | 📺 ESPN, ABC | 🕒 Mon 28 Dec 8:15 PM EST</desc>
+  <programme start="20270101011500 +0000" stop="20270101044500 +0000" channel="teamarr-event-401873156">
+    <title lang="en">Baltimore Ravens @ Cincinnati Bengals</title>
+    <desc lang="en">📰 A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens | 🏈 NFL • Week 17 | BAL 5-9-1 • CIN 10-5 | 🏟️ Paycor Stadium | 📺 Prime Video | 🕒 Thu 31 Dec 8:15 PM EST</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">NFL Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20261229044500 +0000" stop="20261229060000 +0000" channel="teamarr-event-401873155">
+  <programme start="20270101044500 +0000" stop="20270101060000 +0000" channel="teamarr-event-401873156">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Giants @ Lions</desc>
+    <desc lang="en">🏈 NFL • Week 17 | Ravens @ Bengals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261229060000 +0000" stop="20261229120000 +0000" channel="teamarr-event-401873155">
+  <programme start="20270101060000 +0000" stop="20270101120000 +0000" channel="teamarr-event-401873156">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Giants @ Lions</desc>
+    <desc lang="en">🏈 NFL • Week 17 | Ravens @ Bengals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229180000 +0000" channel="teamarr-event-401873155">
+  <programme start="20270101120000 +0000" stop="20270101170014 +0000" channel="teamarr-event-401873156">
     <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Giants @ Lions</desc>
+    <desc lang="en">🏈 NFL • Week 17 | Ravens @ Bengals</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229210013 +0000" channel="teamarr-event-401873155">
-    <title lang="en">Game Has Ended</title>
-    <desc lang="en">🏈 NFL • Week 16 | Giants @ Lions</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/NewYorkGiants/DetroitLions/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/BaltimoreRavens/CincinnatiBengals/logo.png?style=4&amp;fallback=true" />
   </programme>
 </tv>
