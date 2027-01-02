@@ -8,23 +8,7 @@
     <display-name>Washington Commanders @ Jacksonville Jaguars</display-name>
     <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
   </channel>
-  <programme start="20270101230015 +0000" stop="20270102050000 +0000" channel="teamarr-event-401873158">
-    <title lang="en">Tonight @ 8:00 PM EST</title>
-    <desc lang="en">📰 Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs | 🏈 NFL • Week 17 | KC 10-5 • LAC 3-12 | 🏟️ SoFi Stadium | 📺 Peacock | 🕒 Sat 02 Jan 8:00 PM EST | 🎲 KC -7 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270102110000 +0000" channel="teamarr-event-401873158">
-    <title lang="en">Tonight @ 8:00 PM EST</title>
-    <desc lang="en">📰 Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs | 🏈 NFL • Week 17 | KC 10-5 • LAC 3-12 | 🏟️ SoFi Stadium | 📺 Peacock | 🕒 Sat 02 Jan 8:00 PM EST | 🎲 KC -7 (DraftKings)</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102170000 +0000" channel="teamarr-event-401873158">
+  <programme start="20270102110018 +0000" stop="20270102170000 +0000" channel="teamarr-event-401873158">
     <title lang="en">Tonight @ 8:00 PM EST</title>
     <desc lang="en">📰 Pressure on the Chargers as winless home season looms vs the playoff-seeking Chiefs | 🏈 NFL • Week 17 | KC 10-5 • LAC 3-12 | 🏟️ SoFi Stadium | 📺 Peacock | 🕒 Sat 02 Jan 8:00 PM EST | 🎲 KC -7 (DraftKings)</desc>
     <category lang="en">Sports</category>
@@ -57,7 +41,7 @@
     <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20270103043000 +0000" stop="20270103050015 +0000" channel="teamarr-event-401873158">
+  <programme start="20270103043000 +0000" stop="20270103060000 +0000" channel="teamarr-event-401873158">
     <title lang="en">Game Has Ended</title>
     <desc lang="en">🏈 NFL • Week 17 | Chiefs @ Chargers</desc>
     <category lang="en">Sports</category>
@@ -65,23 +49,23 @@
     <category lang="en">Nfl Gamepass</category>
     <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20270101230015 +0000" stop="20270102050000 +0000" channel="teamarr-event-401873160">
-    <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Jaguars host Commanders with playoff implications and a franchise first at stake | 🏈 NFL • Week 17 | WSH 7-7-1 • JAX 11-4 | 🏟️ EverBank Stadium | 📺 NBC | 🕒 Sat 02 Jan 4:30 PM EST | 🎲 JAX -6.5 (DraftKings)</desc>
+  <programme start="20270103060000 +0000" stop="20270103120000 +0000" channel="teamarr-event-401873158">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 17 | Chiefs @ Chargers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102110000 +0000" channel="teamarr-event-401873160">
-    <title lang="en">Today @ 4:30 PM EST</title>
-    <desc lang="en">📰 Jaguars host Commanders with playoff implications and a franchise first at stake | 🏈 NFL • Week 17 | WSH 7-7-1 • JAX 11-4 | 🏟️ EverBank Stadium | 📺 NBC | 🕒 Sat 02 Jan 4:30 PM EST | 🎲 JAX -6.5 (DraftKings)</desc>
+  <programme start="20270103120000 +0000" stop="20270103170018 +0000" channel="teamarr-event-401873158">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 17 | Chiefs @ Chargers</desc>
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
     <category lang="en">Nfl Gamepass</category>
-    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+    <icon src="https://game-thumbs.swvn.io/nfl/KansasCityChiefs/LosAngelesChargers/logo.png?style=4&amp;fallback=true" />
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102170000 +0000" channel="teamarr-event-401873160">
+  <programme start="20270102110018 +0000" stop="20270102170000 +0000" channel="teamarr-event-401873160">
     <title lang="en">Today @ 4:30 PM EST</title>
     <desc lang="en">📰 Jaguars host Commanders with playoff implications and a franchise first at stake | 🏈 NFL • Week 17 | WSH 7-7-1 • JAX 11-4 | 🏟️ EverBank Stadium | 📺 NBC | 🕒 Sat 02 Jan 4:30 PM EST | 🎲 JAX -6.5 (DraftKings)</desc>
     <category lang="en">Sports</category>
@@ -106,7 +90,23 @@
     <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
     <live />
   </programme>
-  <programme start="20270103010000 +0000" stop="20270103050015 +0000" channel="teamarr-event-401873160">
+  <programme start="20270103010000 +0000" stop="20270103060000 +0000" channel="teamarr-event-401873160">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 17 | Commanders @ Jaguars</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103120000 +0000" channel="teamarr-event-401873160">
+    <title lang="en">Game Has Ended</title>
+    <desc lang="en">🏈 NFL • Week 17 | Commanders @ Jaguars</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <category lang="en">Nfl Gamepass</category>
+    <icon src="https://game-thumbs.swvn.io/nfl/WashingtonCommanders/JacksonvilleJaguars/logo.png?style=4&amp;fallback=true" />
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103170018 +0000" channel="teamarr-event-401873160">
     <title lang="en">Game Has Ended</title>
     <desc lang="en">🏈 NFL • Week 17 | Commanders @ Jaguars</desc>
     <category lang="en">Sports</category>
